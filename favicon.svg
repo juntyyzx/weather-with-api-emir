@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e77d0" />
+      <stop offset="100%" stop-color="#569ce8" />
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#skyGrad)" />
+  <circle cx="24" cy="24" r="10.5" fill="url(#sunGrad)" />
+  <path
+    d="M46.5 46H22a9.5 9.5 0 0 1-1.1-18.9A12.5 12.5 0 0 1 44.8 29a8.5 8.5 0 0 1 1.7 17z"
+    fill="#ffffff"
+  />
+</svg>
